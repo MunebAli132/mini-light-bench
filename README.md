@@ -23,6 +23,3 @@ This is for learning and demos, not for designing real optics:
 - Slit patterns are the far-field kind.
 - Beams don't spread on their own.
 
-## Author
-
-Made by Muneeb with the help of Claude. Questions and ideas are welcome in the Issues tab.
