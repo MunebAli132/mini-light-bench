@@ -25,4 +25,4 @@ This is for learning and demos, not for designing real optics:
 
 ## Author
 
-Made by Muneeb. Questions and ideas are welcome in the Issues tab.
+Made by Muneeb with the help of Claude. Questions and ideas are welcome in the Issues tab.
